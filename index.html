@@ -28,7 +28,7 @@
   </head>
   <body>
     <header>
-      <nav class="flex justify-between w-11/12 m-auto py-10">
+      <nav class="flex justify-between w-11/12 m-auto py-5">
         <!-- left nav logo  -->
         <div class="flex gap-3 text-[#006747]">
           <img src="./assets/logo.png" alt="" class="w-15 h-15" />
@@ -42,18 +42,17 @@
         <!-- Right part of nav var -->
         <div class="flex justify-around gap-10 items-center">
           <div class="flex bg-[#3ff16557] px-6 py-3 rounded-2xl gap-3">
-            <p id="life" class="font-bold">0</p>
+            <h2 class="life font-bold">0</h2>
             <img src="./assets/heart.png" alt="" class="w-6 h-6" />
           </div>
           <div class="flex bg-[#3be46050] px-5 py-3 rounded-2xl gap-3">
-            <p id="coin" class="font-bold">100</p>
+            <p id="coin" class="coin font-bold">100</p>
             <img src="./assets/coin.png" alt="" class="w-6 h-6" />
           </div>
           <button
-            id="copy-btn"
-            class="btn bg-[#049639] rounded-3xl p-5 text-white"
+            class="btn bg-[#049639] rounded-3xl p-5 text-white hover:bg-[#02bc46]"
           >
-            2 Copy
+            <span class="copy-btn">0</span> Copy
           </button>
         </div>
       </nav>
@@ -93,11 +92,15 @@
                   alt=""
                   class="bg-[#FFE3E2] p-2 w-12 rounded-2xl"
                 />
-                <i class="fa-regular fa-heart text-3xl pt-[6px]"></i>
+                <i
+                  class="life-clickers fa-regular fa-heart text-3xl pt-[6px]"
+                ></i>
               </div>
               <h2 id="card-title-1" class="card-title">জাতীয় জরুরি সেবা</h2>
-              <p class="text-gray-600">National Emergency</p>
-              <span id="card-emergency-num" class="mt-4 font-bold text-3xl"
+              <p class="card-title-2 text-gray-600">National Emergency</p>
+              <span
+                id="card-emergency-num"
+                class="card-title-3 mt-4 font-bold text-3xl"
                 >999</span
               >
               <div>
@@ -110,14 +113,12 @@
 
               <div class="justify-between card-actions mt-3">
                 <button
-                  id="card-copy-btn"
-                  class="btn px-12 bg-white text-gray-400"
+                  class="card-copy-btn btn px-12 bg-white hover:bg-slate-200 hover:text-gray-800 text-gray-400"
                 >
                   <i class="fa-solid fa-copy"></i>Copy
                 </button>
                 <button
-                  id="card-call-btn"
-                  class="btn px-12 bg-[#00A63E] text-white"
+                  class="card-call-btn btn px-12 bg-[#00A63E] hover:bg-[#02bc46] text-white hover:text-slate-200"
                 >
                   <i class="fa-solid fa-phone"></i>Call
                 </button>
@@ -135,7 +136,7 @@
               </h2>
               <button
                 id="card-clear-btn"
-                class="btn bg-[#049639] rounded-3xl p-5 text-white"
+                class="btn bg-[#049639] rounded-3xl p-5 text-white hover:bg-[#02bc46]"
               >
                 Clear
               </button>
